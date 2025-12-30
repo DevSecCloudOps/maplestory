@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>MapleLand Info</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 1px solid #1e293b;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    header p {
+      margin-top: 8px;
+      color: #94a3b8;
+    }
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #020617;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      padding: 24px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.2s, border 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #38bdf8;
+    }
+    .card h2 {
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+    .card p {
+      color: #94a3b8;
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      text-align: center;
+      color: #64748b;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MapleLand Info</h1>
+  <p>맵 · 몬스터 · 퀘스트 · 아이템 정보 허브</p>
+</header>
+
+<main>
+  <div class="grid">
+    <div class="card">
+      <h2>🗺️ Maps</h2>
+      <p>사냥터, 이동 경로, 추천 레벨</p>
+    </div>
+    <div class="card">
+      <h2>👾 Monsters</h2>
+      <p>레벨, 드랍 아이템, 출현 지역</p>
+    </div>
+    <div class="card">
+      <h2>📜 Quests</h2>
+      <p>퀘스트 조건과 보상 정리</p>
+    </div>
+    <div class="card">
+      <h2>🧰 Items</h2>
+      <p>무기, 방어구, 소비 아이템</p>
+    </div>
+    <div class="card">
+      <h2>💱 Trade Board</h2>
+      <p>아이템 거래 (추후 오픈)</p>
+    </div>
+    <div class="card">
+      <h2>🧑‍🤝‍🧑 Party Finder</h2>
+      <p>파티 모집 (추후 오픈)</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  © 2025 MapleLand Info · Unofficial Fan Site
+</footer>
+
+</body>
+</html>
